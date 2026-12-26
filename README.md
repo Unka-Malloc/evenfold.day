@@ -6,7 +6,7 @@ Static product site for EvenFold / 晨昏报, deployed to Cloudflare Workers Sta
 
 - `/` (English) and `/zh/` (Simplified Chinese, with automatic browser-language redirect unless English is chosen): 11 editorial newspaper spreads styled by `assets/home.css` and `assets/home.js`.
 - `/privacy/` — App privacy summary (App Store privacy policy URL).
-- `/terms/` — Terms of Use, BYOK disclosure, and Evenfold Pro subscription terms.
+- `/terms/` — Terms of Use and BYOK disclosure.
 - `/support/` — Getting started and support (App Store support URL).
 - `/404.html` — Not-found page.
 
