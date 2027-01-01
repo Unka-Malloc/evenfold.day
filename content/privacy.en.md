@@ -30,7 +30,7 @@ Every source is off until you turn it on.
 - **Apple Mail, local folders, Downloads, Desktop and Documents, Safari Reading List, Calendar and Reminders (macOS):** read on your device under the permissions you grant. Removing a folder never deletes your files.
 - **Obsidian (macOS):** recently changed notes from the vaults you turn on.
 - **Agent records (macOS):** recent prompts and final answers of AI coding agents on your Mac.
-- **GitHub, Gmail and Microsoft mail:** connected directly with the service. Access tokens stay in the system Keychain. Mail is only read. EvenFold comments, marks a pull request ready or merges it only when you tell it to.
+- **GitHub:** connected directly with the service. The access token stays in the system Keychain. EvenFold comments, marks a pull request ready or merges it only when you tell it to.
 - **Feeds, calendar subscriptions, weather, exchange rates, market quotes and the public list of free models:** fetched from their public addresses. Such a service sees your network address and what is asked for, for example a city or a stock symbol, and nothing about you or your papers.
 
 What these sources bring is used to write your paper and is then sent to your model provider as Section 1 describes.

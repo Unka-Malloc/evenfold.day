@@ -2,8 +2,8 @@ import { config } from "./config.mjs";
 import { bird, colophon, document, masthead, path } from "./shell.mjs";
 
 const sources = {
-  zh: ["Apple 邮件", "Gmail", "日历", "提醒事项", "GitHub", "Obsidian", "本地文件夹", "Safari 阅读列表", "订阅源", "天气", "汇率", "行情", "编程智能体的记录"],
-  en: ["Apple Mail", "Gmail", "Calendar", "Reminders", "GitHub", "Obsidian", "Local folders", "Safari Reading List", "Feeds", "Weather", "Exchange rates", "Markets", "AI coding agents"]
+  zh: ["Apple 邮件", "日历", "提醒事项", "GitHub", "Obsidian", "本地文件夹", "Safari 阅读列表", "订阅源", "天气", "汇率", "行情", "编程智能体的记录"],
+  en: ["Apple Mail", "Calendar", "Reminders", "GitHub", "Obsidian", "Local folders", "Safari Reading List", "Feeds", "Weather", "Exchange rates", "Markets", "AI coding agents"]
 };
 
 // What the finder on the page looks through: the example edition and the things shown above it.
