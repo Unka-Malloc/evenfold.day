@@ -1,47 +1,32 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Not found — EvenFold</title>
-<meta name="title-en" content="Not found — EvenFold">
-<meta name="title-zh" content="未找到 — 晨昏报">
-<meta name="description" content="Your day, edited into a personal newspaper for Mac, iPhone, and iPad.">
-<meta name="theme-color" content="#F7F4EC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151B1D" media="(prefers-color-scheme: dark)">
+<title>Not found: EvenFold 晨昏报</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#145261">
+<meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://evenfold.day/404.html">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://evenfold.day/">
-<meta property="og:title" content="EvenFold — Your Personal News">
-<meta property="og:description" content="Your day, edited into a personal newspaper for Mac, iPhone, and iPad.">
-<meta property="og:image" content="https://evenfold.day/assets/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/evenfold-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
-<script src="/assets/config.js"></script>
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="zh">跳到正文</span></a>
-<article class="sheet">
-  <header>
-    <div class="folio">
-      <a class="ed" href="/" style="text-decoration:none"><i></i><span data-l="en">EvenFold</span><span data-l="zh">晨昏报</span></a>
-      <nav aria-label="Site"><a href="/"><span data-l="en">Home</span><span data-l="zh">首页</span></a><button type="button" onclick="evenfoldToggleLanguage()" aria-label="Switch language / 切换语言"><span data-l="en">中文</span><span data-l="zh">English</span></button></nav>
-    </div>
-    <div class="dayrule" aria-hidden="true" style="margin-top:14px"><div class="thick"></div><div class="thin"></div><div class="lit"></div>
-      <span class="tick" style="left:25%">06:00</span><span class="tick" style="left:50%">12:00</span><span class="tick" style="left:75%">18:00</span><div class="sun"></div><span class="now"></span></div>
-  </header>
-  <main id="main" class="article">
-    <div data-l="en"><h1 class="hl h-xl" style="margin-top:20px">This page wasn't printed.</h1><p class="deck">The address may have changed. <a class="link" href="/">Return to the front page</a>.</p></div>
-    <div data-l="zh"><h1 class="hl h-xl" style="margin-top:20px">这一页没有印出来。</h1><p class="deck">地址可能已经变了。<a class="link" href="/">回到首页</a>。</p></div>
-  </main>
-  <footer class="foot">
-    <span>© <span data-year>2026</span> EvenFold</span>
-    <nav aria-label="Footer"><a href="/"><span data-l="en">Home</span><span data-l="zh">首页</span></a><a href="/privacy/"><span data-l="en">Privacy</span><span data-l="zh">隐私说明</span></a><a href="/terms/"><span data-l="en">Terms</span><span data-l="zh">使用条款</span></a><a href="/support/"><span data-l="en">Support</span><span data-l="zh">帮助与支持</span></a></nav>
-  </footer>
-</article>
-<script>document.querySelectorAll("[data-year]").forEach(function (n) { n.textContent = new Date().getFullYear(); });</script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="/"><svg class="bird" viewBox="0 0 384 384" aria-hidden="true"><path class="bird-body" d="M152 132C152 89 188 54 231 54s79 35 79 78v58c0 78-54 130-128 130-66 0-122-33-151-88-4-8 5-15 12-9 14 12 28 18 44 18 39 0 65-29 65-69z"/><path class="bird-wing" d="M208 160c36 0 62 29 62 66 0 38-30 64-66 64-28 0-54-10-71-26 48-5 79-45 75-104z"/><circle class="bird-wing" cx="249" cy="120" r="10"/><path class="bird-beak" d="M304 124l44 19c5 2 5 9 0 11l-44 18z"/></svg><span>EvenFold</span></a>
+  <nav aria-label="Site">
+    <a href="/#download">Download</a>
+    <a class="wide" href="/privacy/">Privacy</a>
+    <a class="wide" href="/support/">Help</a>
+    <a data-lang="zh" href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+  </nav>
+</header>
+<main id="main"><section class="paper petrol title lost"><div class="in">
+<h1 class="banner">This page<br>was not printed</h1><p><a href="/">Back to the front page</a></p>
+<h2 lang="zh-Hans">这一页没有印出来</h2><p lang="zh-Hans"><a href="/zh/" hreflang="zh-Hans">回到首页</a></p>
+</div></section></main>
 </body>
 </html>

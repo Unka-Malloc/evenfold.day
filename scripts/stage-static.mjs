@@ -2,6 +2,7 @@
 import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import "./build-pages.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -9,6 +10,7 @@ const dist = path.join(root, "dist");
 const PUBLIC_ENTRIES = [
   "index.html",
   "404.html",
+  "_headers",
   "robots.txt",
   "sitemap.xml",
   "favicon.png",

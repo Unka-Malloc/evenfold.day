@@ -1,47 +1,40 @@
 # evenfold.day
 
-Static product site for EvenFold / 晨昏报, deployed to Cloudflare Workers Static Assets (custom domain `evenfold.day`). Built with plain HTML, CSS, and vanilla JavaScript using system fonts — no bundler, analytics, cookies, or third-party requests.
+The website of EvenFold / 晨昏报, served by Cloudflare Workers Static Assets. Plain HTML, CSS and JavaScript: no bundler, no framework, no analytics, no cookies and no third-party requests.
+
+It looks the way the app does. One roll of full-width coloured papers starts with the morning edition and ends with the evening one. The colours are those of the app's default theme, light and dark; they live at the top of `assets/site.css` and come from `PaperStock.swift` in the app.
 
 ## Pages
 
-- `/` (English) and `/zh/` (Simplified Chinese, with automatic browser-language redirect unless English is chosen): 11 editorial newspaper spreads styled by `assets/home.css` and `assets/home.js`.
-- `/privacy/` — App privacy summary (App Store privacy policy URL).
-- `/terms/` — Terms of Use and BYOK disclosure.
-- `/support/` — Getting started and support (App Store support URL).
-- `/404.html` — Not-found page.
+English and Simplified Chinese, each at its own address: `/`, `/privacy/`, `/terms/`, `/support/`, and the same under `/zh/`. Someone whose browser prefers Chinese is taken from an English address to the Chinese one until they choose English.
 
-Each spread scales proportionally to fill the viewport, follows system light/dark appearance, and honors Reduce Motion. On holidays, the masthead displays a matching illustration, and the seasons spread plots the year ahead using `assets/calendar.js` (Hong Kong Observatory Gregorian–Lunar tables for 2026–2100 and standard calendar rules).
+```sh
+node scripts/build-pages.mjs      # writes the pages from src/ and content/
+node scripts/stage-static.mjs     # does the same, then copies what is public to dist/
+```
 
-## Configuration
+- `src/config.mjs`: the download address and the contact address. While `macDownload` is empty the pages say that the app is on its way.
+- `src/home.mjs`: the front page in both languages. Its stories and kept things are the app's own example edition.
+- `content/privacy.*.md`, `content/terms.*.md`: copies of `docs/legal/` in the app's repository. Change them there first, so that the app and the site say the same.
+- `content/support.*.md`: the help page.
 
-Edit `assets/config.js` to update public links:
+- `_headers`: response headers. They also keep Cloudflare from adding its analytics script to the pages, so check a live page for outside requests after changing them.
 
-- `macDownload` — Optional direct Mac `.dmg` release URL. When empty, the homepage displays the App Store coming-soon state (or App Store links once configured).
-- `appStore.mac` / `appStore.ios` — App Store product URLs once listed.
-- `contactEmail` — Public privacy, terms, and support address; every page renders it from this one value.
+The HTML files are written by the script. Edit the sources instead.
 
-## Deployment (Cloudflare Workers Static Assets)
+## Fonts and pictures
 
-Stage only public web files into `./dist/`:
+Headlines use Songti SC where the system has it. Elsewhere they use the cut-down copies in `assets/fonts/`, which hold only the characters that occur on the pages. Run `scripts/subset-fonts.py` again when a Chinese headline changes.
+
+`assets/img/app/` shows the real window with the example edition. The app's repository draws it: `SITE_ROOT=<this folder> bash scripts/check-report-visuals.sh --live=site`.
+
+## Deployment
 
 ```sh
 node scripts/stage-static.mjs
-```
-
-`scripts/stage-static.mjs` copies `index.html`, `404.html`, `robots.txt`, `sitemap.xml`, `favicon.png`, `apple-touch-icon.png`, `assets/`, `zh/`, `privacy/`, `terms/`, and `support/` into `./dist/`; repository files such as `.git/`, `wrangler.jsonc`, `README.md` and `scripts/` are never published.
-
-Deploy `./dist/` using `wrangler.jsonc`:
-
-```sh
 wrangler deploy
 ```
 
 ## Releases
 
-EvenFold is closed source; this repository never holds application source. Each direct Mac release is a GitHub release tagged `v<version>` whose assets are the signed and notarized `EvenFold-<version>.dmg`, its `SHA256SUMS` list and the Sparkle `appcast.xml`. The app's update feed reads `releases/latest/download/appcast.xml`.
-
-## Assets
-
-- `assets/img/app/` holds synthetic light/dark macOS and iOS app screenshots (`en`/`zh`).
-- `assets/img/bookstall.webp` and `assets/img/aircraft-wing.webp` are Unsplash photographs; credits are listed in `assets/img/CREDITS.md` and on the About spread.
-- `assets/og-image.png`, `favicon.png`, `apple-touch-icon.png`, and `assets/brand/icon-512.png` are generated from the app icon and social-card scripts in the app repository.
+EvenFold is independent, closed-source personal software. This repository holds only the website. Each macOS release is a signed and notarized `EvenFold-<version>.dmg` with a matching SHA-256 checksum. There is no built-in updater.

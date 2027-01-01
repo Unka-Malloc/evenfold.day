@@ -1,0 +1,9 @@
+# no-transform keeps Cloudflare from adding its analytics script to the pages, which promise that there is none.
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
