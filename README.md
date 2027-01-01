@@ -37,4 +37,4 @@ wrangler deploy
 
 ## Releases
 
-EvenFold is independent, closed-source personal software. This repository holds only the website. Each macOS release is a signed and notarized `EvenFold-<version>.dmg` with a matching SHA-256 checksum. There is no built-in updater.
+EvenFold is independent, closed-source personal software. This repository holds only the website. Each macOS release is a signed and notarized `EvenFold-<version>.dmg`, served by the site itself from `/downloads/` with a `.sha256` file beside it. Put the file into `downloads/`, which git ignores, and name it in `src/config.mjs`. Staging stops when it is missing. There is no built-in updater.

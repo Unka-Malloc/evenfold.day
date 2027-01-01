@@ -8,7 +8,7 @@ EvenFold (晨昏报) is an independent personal newspaper application. It has no
 
 EvenFold has no model of its own. You choose a provider, such as DeepSeek, OpenAI, Anthropic or another compatible service, and give EvenFold your own API key for it. Requests go straight from your device to that provider.
 
-- **To write an edition:** the complete text of the messages, calendar entries, reminders, notes and other records from the sources you turned on, with their senders, recipients and dates; what earlier editions said about matters still open; and a short summary of the feedback you gave. On a Mac, editions are also written by themselves at 06:00 and 18:00 while EvenFold is open. After you have read an edition through, it may be continued with the same material.
+- **To write an edition:** the complete text of the messages, calendar entries, reminders, notes and other records from the sources you turned on, with their senders, recipients and dates; what earlier editions said about matters still open; and a short summary of the feedback you gave. On a Mac, editions are also written by themselves at 06:00 and 18:00 while EvenFold is open. After you have read an edition through, it may be continued with the messages it left out.
 - **To translate, to answer a question about a story or to review a pull request:** the edition, the story with its originals, or the code changes.
 - **To file what you put into EvenFold:** its text or picture, once, for a title, a summary and a subject.
 - **When a search finds nothing and you press "Let the model look":** your words, and the titles, summaries, subjects and dates of what you kept and read. Originals are not sent.
