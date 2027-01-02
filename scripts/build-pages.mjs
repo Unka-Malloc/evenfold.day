@@ -36,7 +36,7 @@ function prose(source) {
 }
 
 const described = {
-  privacy: { en: "What EvenFold sends to the model provider you choose, what stays on your device, and how to delete it.", zh: "晨昏报会把什么发给你选的模型服务商，什么留在你的设备上，怎样删除。" },
+  privacy: { en: "What EvenFold sends to the model provider you designate, what is stored on your device, and how to delete it.", zh: "晨昏报发送给模型供应商的内容、保存在设备上的内容，以及管理与删除数据的方式。" },
   terms: { en: "The terms for using EvenFold.", zh: "使用晨昏报的条款。" },
   support: { en: "How to install EvenFold, choose a model, turn on sources and put things in.", zh: "怎样安装晨昏报、选模型、打开来源和放东西进来。" }
 };

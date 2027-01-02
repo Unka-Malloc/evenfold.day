@@ -1,48 +1,42 @@
-# EvenFold Privacy Notice
+# Privacy Notice
 
-**Effective Date:** January 1, 2027 · **Last Updated:** January 1, 2027 · **Version:** 1.3
+EvenFold writes your paper from the sources you select. Their content is sent from your device directly to the AI model provider you designate, and the finished paper is stored on your device.
 
-EvenFold (晨昏报) is an independent personal newspaper application. It has no account and no server of its own, and carries no advertising, analytics or telemetry. To write your paper it sends material from the sources you turn on to the AI model provider you choose. Section 1 says what that is, because it matters most.
+## Content sent to the model provider
 
-## 1. What is sent to your AI model provider
+Requests use your own API key. Depending on the purpose, they contain:
 
-EvenFold has no model of its own. You choose a provider, such as DeepSeek, OpenAI, Anthropic or another compatible service, and give EvenFold your own API key for it. Requests go straight from your device to that provider.
+- **Writing an edition:** The full text of messages, calendar entries, reminders, notes and other items from the sources you have turned on, including senders, recipients and dates; matters that are still open; and a summary of your feedback.
+- **Translation, questions and pull request reviews:** The edition, the story and its originals, or the code changes concerned.
+- **Filing kept items:** The text or picture of each item, sent once, to produce a title, a summary and subjects.
+- **Searching by meaning:** After you press "Let the model look", your search words and the titles, summaries, subjects and dates of kept items and stories.
 
-- **To write an edition:** the complete text of the messages, calendar entries, reminders, notes and other records from the sources you turned on, with their senders, recipients and dates; what earlier editions said about matters still open; and a short summary of the feedback you gave. On a Mac, editions are also written by themselves at 06:00 and 18:00 while EvenFold is open. After you have read an edition through, it may be continued with the messages it left out.
-- **To translate, to answer a question about a story or to review a pull request:** the edition, the story with its originals, or the code changes.
-- **To file what you put into EvenFold:** its text or picture, once, for a title, a summary and a subject.
-- **When a search finds nothing and you press "Let the model look":** your words, and the titles, summaries, subjects and dates of what you kept and read. Originals are not sent.
+On a Mac, new editions are written automatically at 06:00 and 18:00 while EvenFold is open. After you have read an edition, it may be continued with material it did not include.
 
-Before the first request EvenFold names the provider and its address and asks for your consent, and it asks again when you change the provider. The provider handles what it receives under your own account with it and under its own terms and privacy policy, which decide how long it is kept and whether it is used for training. Please read them before you connect a mailbox. Your API key is kept in the system Keychain and is sent only to that provider.
+Before the first request, EvenFold states the provider's name and address and asks for your consent. It asks again when you change the provider. The provider handles the content under its own terms and privacy policy, including how long it is retained and whether it is used for training; we recommend reading them before you connect a mailbox. If the model runs on your own computer, the content is processed on that computer only.
 
-If you connect a model that runs on your own computer, these requests stay on that computer.
+## Content stored on your device
 
-## 2. What stays on your device
+Editions, originals, annotations, kept items, reading preferences and followed matters are stored on your device until you delete them. API keys and access tokens are stored in the system Keychain. Searching and learning from your reading habits take place on the device.
 
-Your editions, source quotations, annotations, the things you put into EvenFold, reading preferences and followed matters are stored on your device. We cannot see them. Every edition is kept until you clear the library or delete all data. Searching happens on your device, and so does learning from what you read and keep.
+If you choose iCloud Drive, the current edition, annotations and kept items are stored in your private iCloud container, which Apple synchronizes between your devices. Earlier editions, keys, permissions and followed matters remain on the device.
 
-If you choose iCloud Drive in Settings, the current edition, annotations and the things you put in are stored in your own private iCloud container, which Apple synchronizes between your devices. Earlier editions, credentials, source permissions and followed matters stay on the device.
+EvenFold requires no account. It contains no advertising and collects no usage data.
 
-## 3. Sources you connect
+## Sources and permissions
 
-Every source is off until you turn it on.
+Sources are off by default. You turn on each one.
 
-- **Apple Mail, local folders, Downloads, Desktop and Documents, Safari Reading List, Calendar and Reminders (macOS):** read on your device under the permissions you grant. Removing a folder never deletes your files.
-- **Obsidian (macOS):** recently changed notes from the vaults you turn on.
-- **Agent records (macOS):** recent prompts and final answers of AI coding agents on your Mac.
-- **GitHub:** connected directly with the service. The access token stays in the system Keychain. EvenFold comments, marks a pull request ready or merges it only when you tell it to.
-- **Feeds, calendar subscriptions, weather, exchange rates, market quotes and the public list of free models:** fetched from their public addresses. Such a service sees your network address and what is asked for, for example a city or a stock symbol, and nothing about you or your papers.
+- **Content on your device:** Mail, calendars, reminders, the Safari Reading List, Obsidian notes, selected folders, and recent prompts and answers of AI coding agents are read under the permissions you grant. Some sources are available on the Mac only.
+- **GitHub:** Connected directly from your device. Comments, marking a pull request ready and merging take place only on your instruction.
+- **Public information:** Feeds, calendar subscriptions, weather, exchange rates, market quotes, the list of free models, pictures in stories and the pages behind kept links are fetched from their own sites. A site can see your network address and what is requested, such as a city or a stock symbol. Pictures and pages are fetched over HTTPS without cookies.
 
-What these sources bring is used to write your paper and is then sent to your model provider as Section 1 describes.
+## Managing and deleting data
 
-## 4. Pictures and links
+You can turn off a source, withdraw system permissions or remove API keys at any time, and erase all local data and credentials under Settings, Storage. To delete content a model provider has already received, contact that provider.
 
-Pictures in stories, and the pages behind links you put in, are fetched from their own sites over HTTPS without cookies.
+## Contact
 
-## 5. Deleting your data
+support@evenfold.day · https://evenfold.day/support/
 
-You can turn off any source, withdraw permissions in System Settings, remove API keys, or erase all local data and credentials under Settings, Storage. What a model provider has already received is deleted by asking that provider.
-
-## 6. Contact
-
-Questions about privacy: **support@evenfold.day** · https://evenfold.day/support/
+**Effective Date:** January 1, 2027 · **Last Updated:** January 2, 2027 · **Version:** 1.3
